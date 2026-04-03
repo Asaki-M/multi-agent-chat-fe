@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default;
+}
+
+:root {
+  --chat-bg-1: #f8fafc;
+  --chat-bg-2: #f1f5f9;
+  --chat-dot: rgba(71, 85, 105, 0.08);
+}
+
+body {
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', ui-sans-serif, sans-serif;
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(59, 130, 246, 0.14) 0%, transparent 34%),
+    radial-gradient(circle at 82% 88%, rgba(14, 165, 233, 0.14) 0%, transparent 35%),
+    radial-gradient(var(--chat-dot) 1px, transparent 1px),
+    linear-gradient(135deg, var(--chat-bg-1), var(--chat-bg-2));
+  background-size: auto, auto, 18px 18px, auto;
+  min-height: 100vh;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.chat-title {
+  font-family: 'Space Grotesk', ui-sans-serif, sans-serif;
+  letter-spacing: -0.02em;
+}
