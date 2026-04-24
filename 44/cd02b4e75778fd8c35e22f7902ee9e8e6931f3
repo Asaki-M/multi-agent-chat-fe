@@ -1,0 +1,42 @@
+frontend-api-prompt.md
+  ac75b35b1babdf29 1-421
+src/api/room.ts
+  d3db7ee84322f216 1-53
+src/types/room.ts
+  d3db7ee84322f216 1-59
+vite.config.ts
+  d3db7ee84322f216 2-3,8-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.4",
+  "base_commit_sha": "44cd02b4e75778fd8c35e22f7902ee9e8e6931f3",
+  "prompts": {
+    "ac75b35b1babdf29": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019dbed2-3bb3-7a30-a856-7bce3a867968",
+        "model": "unknown"
+      },
+      "human_author": "qinghuan",
+      "messages": [],
+      "total_additions": 421,
+      "total_deletions": 0,
+      "accepted_lines": 421,
+      "overriden_lines": 0
+    },
+    "d3db7ee84322f216": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019dbed1-cb7a-78d1-987c-215772f99396",
+        "model": "gpt-5.5"
+      },
+      "human_author": "qinghuan",
+      "messages": [],
+      "total_additions": 1239,
+      "total_deletions": 540,
+      "accepted_lines": 701,
+      "overriden_lines": 0
+    }
+  }
+}
