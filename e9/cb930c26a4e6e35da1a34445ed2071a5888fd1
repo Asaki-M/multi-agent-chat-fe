@@ -1,0 +1,14 @@
+src/App.vue
+  h_8d050896203f0f 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.8",
+  "base_commit_sha": "e9cb930c26a4e6e35da1a34445ed2071a5888fd1",
+  "prompts": {},
+  "humans": {
+    "h_8d050896203f0f": {
+      "author": "qinghuan <1041220793@qq.com>"
+    }
+  }
+}
