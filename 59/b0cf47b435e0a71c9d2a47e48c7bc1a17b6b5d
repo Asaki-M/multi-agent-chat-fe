@@ -1,0 +1,14 @@
+aa.doc
+  h_8d050896203f0f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.8",
+  "base_commit_sha": "59b0cf47b435e0a71c9d2a47e48c7bc1a17b6b5d",
+  "prompts": {},
+  "humans": {
+    "h_8d050896203f0f": {
+      "author": "qinghuan <1041220793@qq.com>"
+    }
+  }
+}
