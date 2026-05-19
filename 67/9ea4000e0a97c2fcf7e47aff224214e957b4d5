@@ -1,0 +1,14 @@
+package.json
+  h_8d050896203f0f 4-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.10",
+  "base_commit_sha": "679ea4000e0a97c2fcf7e47aff224214e957b4d5",
+  "prompts": {},
+  "humans": {
+    "h_8d050896203f0f": {
+      "author": "qinghuan <1041220793@qq.com>"
+    }
+  }
+}
