@@ -310,42 +310,42 @@ connected
 建议至少维护这些状态：
 
 ```ts
-type Agent = {
+interface Agent {
   name: string
   sysPrompt: string
   model?: string
 }
 
-type RoomEvent =
+type RoomEvent
+  = | {
+    id: string
+    type: 'status'
+    event: 'agent_added' | 'agent_removed' | 'conversation_started' | 'conversation_completed' | 'conversation_failed'
+    detail: string
+    timestamp: string
+  }
   | {
-      id: string
-      type: 'status'
-      event: 'agent_added' | 'agent_removed' | 'conversation_started' | 'conversation_completed' | 'conversation_failed'
-      detail: string
-      timestamp: string
-    }
+    id: string
+    type: 'message'
+    from: string
+    to: string
+    message: string
+    round: number
+    trigger: 'user' | 'agent' | 'system'
+    timestamp: string
+  }
   | {
-      id: string
-      type: 'message'
-      from: string
-      to: string
-      message: string
-      round: number
-      trigger: 'user' | 'agent' | 'system'
-      timestamp: string
-    }
-  | {
-      id: string
-      type: 'reply'
-      from: string
-      to: string
-      round: number
-      trigger: 'user' | 'agent' | 'system'
-      agentName: string
-      text: string
-      response: unknown
-      timestamp: string
-    }
+    id: string
+    type: 'reply'
+    from: string
+    to: string
+    round: number
+    trigger: 'user' | 'agent' | 'system'
+    agentName: string
+    text: string
+    response: unknown
+    timestamp: string
+  }
 ```
 
 ## 推荐交互流程
