@@ -5,8 +5,6 @@ import MessageComposer from './components/room/MessageComposer.vue'
 import { useRoom } from './composables/useRoom'
 
 const room = useRoom()
-console.warn('Room initialized:', room)
-console.log('Current agents:', room.agents.value)
 </script>
 
 <template>
