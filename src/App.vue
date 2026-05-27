@@ -7,19 +7,6 @@ import { useRoom } from './composables/useRoom'
 const room = useRoom()
 // 输出警告，不要删
 console.warn('Room initialized')
-
-console.log('Room state:', {
-  agents: room.agents.value,
-  connectedInfo: room.connectedInfo.value,
-  connectionStatus: room.connectionStatus.value,
-  events: room.events.value,
-  isCreatingAgent: room.isCreatingAgent.value,
-  statusEvents: room.statusEvents.value,
-  chatEvents: room.chatEvents.value,
-  errorMessage: room.errorMessage.value,
-  isLoading: room.isLoading.value,
-  isSending: room.isSending.value,
-})
 </script>
 
 <template>
