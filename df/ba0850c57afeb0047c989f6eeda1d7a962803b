@@ -1,0 +1,19 @@
+index.html
+  s_e4ad1c2d4b5384::t_2b8e316e957f21 16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "dfba0850c57afeb0047c989f6eeda1d7a962803b",
+  "prompts": {},
+  "sessions": {
+    "s_e4ad1c2d4b5384": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_197b605b2ffe7MqjAXhvuEJiJo",
+        "model": "deepseek-v4-flash-free"
+      },
+      "human_author": "qinghuan <1041220793@qq.com>"
+    }
+  }
+}
